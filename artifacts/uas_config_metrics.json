@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "train_rows": 614,
+  "test_rows": 154,
+  "best_nb_var_smoothing": 1e-09,
+  "best_gb_learning_rate": 0.2,
+  "models_evaluation": {
+    "GaussianNB_Baseline": {
+      "accuracy": 0.7013,
+      "precision_pos1": 0.5667,
+      "recall_pos1": 0.6296,
+      "f1_pos1": 0.5965,
+      "roc_auc": 0.7646,
+      "confusion_matrix": [
+        [
+          74,
+          26
+        ],
+        [
+          20,
+          34
+        ]
+      ]
+    },
+    "GradientBoosting_Ensemble": {
+      "accuracy": 0.7273,
+      "precision_pos1": 0.62,
+      "recall_pos1": 0.5741,
+      "f1_pos1": 0.5962,
+      "roc_auc": 0.823,
+      "confusion_matrix": [
+        [
+          81,
+          19
+        ],
+        [
+          23,
+          31
+        ]
+      ]
+    }
+  }
+}
